@@ -1,2 +1,3 @@
 # SyncWatch
-Indev lightweight watch party application that synchronizes video playback across multiple users in real time.
+---
+SyncWatch is an in-development watch party app for synchronizing playback between multiple users in real time.
